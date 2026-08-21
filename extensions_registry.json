@@ -62,6 +62,19 @@
           }
         ]
       },
+      [
+    {
+      "title": "Greeting Card",
+      "type": "my_first_widget_greeting",
+      "description": "A simple greeting card widget",
+      "category": "custom",
+      "source": {
+        "path": "widgets/greeting",
+        "entry": "index.html"
+      }
+    }
+  ]
+  ,
       "defaultConfig": {
         "title": "Countries Html",
         "description": "A widget built with HTML and the Widget SDK."
